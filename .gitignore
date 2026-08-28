@@ -11,6 +11,8 @@ dataset_fisheye/
 windows_4fisheye/
 vis/
 vis_pred_3d/
+save0618/
+save_vis_4fisheye/
 git-apa-perception-mono3dod-t2/mono3DOD_Parking/mono3DOD_Parking_code/exp/ddd/default/
 git-apa-perception-mono3dod-t2/mono3DOD_Parking/mono3DOD_Parking_code/exp/
 # 图片、视频等原始数据
